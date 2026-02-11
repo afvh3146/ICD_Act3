@@ -21,7 +21,19 @@ negocio, con evidencia cuantitativa y visual.
 
 ---
 
-## 📂 Estructura del repositorio
+## 📁 Estructura del repositorio
+
+- `ICD_Act3.ipynb`  
+  Notebook de análisis exploratorio, modelado y generación de figuras.
+  Contiene todo el respaldo computacional del proyecto.
+
+- `Informe_Act_3_ICD.pdf`  
+  Informe técnico final, estructurado bajo CRISP-DM, con resultados,
+  interpretación y recomendaciones de negocio.
+
+- `README.md`  
+  Descripción general del proyecto y guía de navegación del repositorio.
+
 
 ---
 
